@@ -8,7 +8,7 @@ Better Control is a mod designed to let you temporarily control non-household Si
 
 Whether you're looking to manage Sim autonomy, explore optional behaviour systems or simply understand how everything works, this Wiki is here to help you get the most out of Better Control.
 
-✢–✢–✢–✢–⚜️–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Getting Started
 
@@ -59,7 +59,7 @@ This integration is experimental and was developed and tested with WickedWhims v
 
 **[[WickedWhims Integration]]**
 
-✢–✢–✢–✢–⚜️–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Important — Installation & Dependencies
 
@@ -91,7 +91,7 @@ Solutions to common installation and gameplay issues.
 
 Discover what has changed across Better Control versions.
 
-✢–✢–✢–✢–⚜️–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Downloads & Community
 
@@ -107,7 +107,7 @@ Follow development, explore announcements and participate in community discussio
 
 Discover the experimental WickedWhims integration and its early-access information.
 
-✢–✢–✢–✢–⚜️–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Development & Feedback
 
@@ -117,6 +117,6 @@ My goal is to expand gameplay possibilities without unnecessarily disrupting the
 
 If you encounter an issue, have an idea for a new behaviour system or simply wish to share your experience, you're always welcome to get in touch.
 
-Thank you for your interest in Better Control and for supporting its development! ❤️
+Thank you for your interest in Better Control and for supporting its development!
 
 *— Apocrate*
