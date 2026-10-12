@@ -2,7 +2,7 @@
 
 **Official Documentation & User Guides for The Sims 4**
 
-Welcome to the official **Better Control Wiki**
+Welcome to the official **Better Control Wiki**!
 
 Better Control is a mod designed to let you temporarily control non-household Sims in a stable, immersive and lore-friendly way, whilst remaining as faithful as possible to EA/Maxis' native gameplay systems.
 
