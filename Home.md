@@ -8,8 +8,8 @@ Better Control is a mod designed to let you temporarily control non-household Si
 
 Whether you're looking to manage Sim autonomy, explore optional behaviour systems or simply understand how everything works, this Wiki is here to help you get the most out of Better Control.
 
-
 ✢–✢–✢–✢–⚜️–✢–✢–✢–✢
+***
 
 
 ## Getting Started
