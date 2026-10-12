@@ -59,7 +59,7 @@ This integration is experimental and was developed and tested with WickedWhims v
 
 **[[WickedWhims Integration]]**
 
-✢–✢–✢–✢–✢–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Important — Installation & Dependencies
 
@@ -91,7 +91,7 @@ Solutions to common installation and gameplay issues.
 
 Discover what has changed across Better Control versions.
 
-✢–✢–✢–✢–✢–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Downloads & Community
 
@@ -107,7 +107,7 @@ Follow development, explore announcements and participate in community discussio
 
 Discover the experimental WickedWhims integration and its early-access information.
 
-✢–✢–✢–✢–✢–✢–✢–✢–✢
+✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢–✢
 
 ## Development & Feedback
 
