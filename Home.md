@@ -46,6 +46,23 @@ Let eligible Sims dance autonomously, with adjustable intensity settings to suit
 
 **[[Autonomous Dance Behaviour]]**
 
+### Passersby Behaviour — Neighbourhood Activity & NPC Gathering
+
+Bring more life to your neighbourhood's Open Streets with an optional system designed to manage walkby activity, population density and NPC movement whilst building upon EA/Maxis' native gameplay systems.
+
+- **Three operating modes:** Original EA schedules, random neighbourhood walkby profiles and forced crowd generation.
+- **Adjustable density:** From ×1 to ×10, depending on the selected mode.
+- **Configurable population targets:** Choose between 25, 35, 50, 70 or 90 Sims.
+- **Optional EA NPC limit adjustment:** Allow larger populations without automatically overriding the game's default limit.
+- **NPC gathering:** Ask eligible non-household Sims to move towards a location of your choice using EA's native routing interactions.
+- **In-game configuration:** Access the module's settings and diagnostic tools by clicking on a lamp.
+
+The module remains optional and does not replace EA's native walkby system. Actual population levels depend on the game's spawning rules, available Sims and the selected configuration.
+
+**✛ [[Passersby — Complete User Guide|Passersby-Module-Guide]]**
+
+**✛ [[Passants — Guide complet en français|Passants-Guide-FR]]**
+
 ### WickedWhims Integration — Experimental Beta
 
 An optional integration designed to provide additional control over WickedWhims' autonomy settings.
