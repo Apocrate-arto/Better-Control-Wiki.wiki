@@ -46,7 +46,7 @@ Fichier : `BetterControl_Behaviour_Dance.package`.
 
 Dans les versions de développement contenant ce module, utilisez les luminaires du terrain actif pour configurer l’activité des rues. Le code prévoit les modes Calendrier EA, Quartiers aléatoires et Foules forcées, ainsi que des réglages de densité et de plafond. Les limites élevées peuvent affecter les performances ; relever le plafond EA affecte globalement les PNJ. Commencez par le calendrier EA et la densité x1.
 
-Installez ensemble `BetterControl_Behaviour_Passersby.package` et `BetterControl_Behaviour_Passersby.ts4script`. Le mod principal est requis. Ne mélangez pas le module séparé avec les anciennes versions intégrées.
+Installez ensemble `BetterControl_Behaviour_Passersby.package` et `BetterControl_Behaviour_Passersby.ts4script`. Le mod principal est requis.
 
 ### Intégration WickedWhims
 

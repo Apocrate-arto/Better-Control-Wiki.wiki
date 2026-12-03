@@ -46,7 +46,7 @@ File: `BetterControl_Behaviour_Dance.package`.
 
 In development versions containing this module, use lights on the active lot to configure street activity. The source includes EA schedule, random neighbourhoods and forced crowds modes, density and population caps. Higher limits can affect performance; raising the EA cap affects NPCs globally. Start with the default EA schedule and density x1.
 
-Install both `BetterControl_Behaviour_Passersby.package` and `BetterControl_Behaviour_Passersby.ts4script` together. The core mod is required. Do not mix the separate module with older integrated versions.
+Install both `BetterControl_Behaviour_Passersby.package` and `BetterControl_Behaviour_Passersby.ts4script` together. The core mod is required.
 
 ### WickedWhims Integration
 
