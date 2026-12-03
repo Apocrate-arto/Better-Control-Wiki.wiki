@@ -34,7 +34,6 @@ Ajout d'un nouveau module facultatif consacré à l'activité des quartiers.
 - Ajustement facultatif de la limite globale de PNJ d'EA.
 - Rassemblement des PNJ grâce aux interactions natives de déplacement.
 - Réglages et diagnostics accessibles en jeu depuis les luminaires.
-- Fichiers indépendants nécessitant le mod principal Better Control.
 
 Les objectifs de population restent soumis aux systèmes d'apparition et de déplacement d'EA.
 
@@ -125,6 +124,8 @@ Leur objectif est de fournir des informations de diagnostic supplémentaires plu
 Consultez les instructions de publication correspondantes avant d'installer une version Debug.
 
 ## Développement et disponibilité
+
+Le développement récent sépare Passersby en deux fichiers facultatifs : un package et un script. Consultez les notes de publication correspondantes pour connaître leur disponibilité.
 
 Better Control continue d'évoluer grâce au développement interne, aux expérimentations et aux retours de la communauté.
 

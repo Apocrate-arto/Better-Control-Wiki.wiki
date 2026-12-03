@@ -34,7 +34,6 @@ Added a new optional module dedicated to neighbourhood activity.
 - Optional adjustment of EA's global NPC limit.
 - NPC gathering using native movement interactions.
 - In-game settings and diagnostics accessible through lighting objects.
-- Separate module files requiring the main Better Control mod.
 
 Population targets remain subject to EA's spawning and routing systems.
 
@@ -125,6 +124,8 @@ Their purpose is to provide additional diagnostic information, rather than intro
 Consult the corresponding release instructions before installing a Debug build.
 
 ## Development and availability
+
+Recent development separates Passersby into its own optional package and script files. Check the corresponding release notes for availability.
 
 Better Control continues to evolve through internal development, experimentation and community feedback.
 

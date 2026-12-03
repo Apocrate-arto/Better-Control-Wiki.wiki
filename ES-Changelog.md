@@ -34,7 +34,6 @@ Incorporación de un nuevo módulo opcional dedicado a la actividad de los barri
 - Ajuste opcional del límite global de PNJ de EA.
 - Reunión de PNJ mediante interacciones originales de desplazamiento.
 - Ajustes y diagnósticos accesibles desde los objetos de iluminación.
-- Archivos independientes que requieren el mod principal Better Control.
 
 Los objetivos de población siguen sujetos a los sistemas de aparición y desplazamiento de EA.
 
@@ -125,6 +124,8 @@ Su objetivo es proporcionar información de diagnóstico adicional en lugar de i
 Consulta las instrucciones de publicación correspondientes antes de instalar una versión Debug.
 
 ## Desarrollo y disponibilidad
+
+El desarrollo reciente separa Passersby en dos archivos opcionales: un paquete y un script. Consulta las notas de publicación correspondientes para conocer su disponibilidad.
 
 Better Control continúa evolucionando mediante el desarrollo interno, la experimentación y las aportaciones de la comunidad.
 
