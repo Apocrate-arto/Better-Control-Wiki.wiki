@@ -40,6 +40,14 @@ Encourages spontaneous dancing for non-playable Sims and household Sims marked a
 
 File: `BetterControl_Behaviour_Dance.package`.
 
+### Passersby Behaviour (Walkbys)
+
+✛ [Passersby — Complete User Guide](Passersby-Module-Guide)
+
+In development versions containing this module, use lights on the active lot to configure street activity. The source includes EA schedule, random neighbourhoods and forced crowds modes, density and population caps. Higher limits can affect performance; raising the EA cap affects NPCs globally. Start with the default EA schedule and density x1.
+
+Install both `BetterControl_Behaviour_Passersby.package` and `BetterControl_Behaviour_Passersby.ts4script` together. The core mod is required. Do not mix the separate module with older integrated versions.
+
 ### WickedWhims Integration
 
 ✛ [WickedWhims Integration — Complete User Guide](EN-WickedWhims)
@@ -47,14 +55,6 @@ File: `BetterControl_Behaviour_Dance.package`.
 Optional integration with WickedWhims. Provides global autonomy controls through the sofa menu. Requires the core mod and WickedWhims. Consult the release notes for supported settings and compatibility.
 
 File: `BetterControl_Behaviour_WickedWhims.package`.
-
-### Passersby Behaviour (Walkbys)
-
-In development versions containing this module, use lights on the active lot to configure street activity. The source includes EA schedule, random neighbourhoods and forced crowds modes, density and population caps. Higher limits can affect performance; raising the EA cap affects NPCs globally. Start with the default EA schedule and density x1.
-
-Install both `BetterControl_Behaviour_Passersby.package` and `BetterControl_Behaviour_Passersby.ts4script` together. The core mod is required. Do not mix the separate module with older integrated versions.
-
-✛ [Passersby — Complete User Guide](Passersby-Module-Guide)
 
 ## Compatibility & limitations
 

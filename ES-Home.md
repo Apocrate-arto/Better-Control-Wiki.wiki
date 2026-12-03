@@ -40,6 +40,14 @@ Fomenta el baile espontáneo de Sims no jugables y miembros de la unidad domést
 
 Archivo: `BetterControl_Behaviour_Dance.package`.
 
+### Passersby Behaviour — Comportamiento de transeúntes
+
+✛ [Transeúntes — Guía completa](ES-Passersby)
+
+En las versiones de desarrollo que incluyen este módulo, utiliza las lámparas del solar activo para configurar la actividad de las calles. El código contempla los modos de horario de EA, barrios aleatorios y multitudes forzadas, así como ajustes de densidad y límites de población. Los límites elevados pueden afectar al rendimiento; aumentar el límite de EA afecta globalmente a los PNJ. Empieza con el horario de EA y densidad x1. Los nombres de estos ajustes se traducen aquí con fines explicativos y pueden aparecer en inglés en el juego.
+
+Instala juntos `BetterControl_Behaviour_Passersby.package` y `BetterControl_Behaviour_Passersby.ts4script`. Se requiere el mod principal. No combines el módulo separado con versiones antiguas integradas.
+
 ### Integración de WickedWhims
 
 ✛ [Integración de WickedWhims — Guía completa](ES-WickedWhims)
@@ -47,14 +55,6 @@ Archivo: `BetterControl_Behaviour_Dance.package`.
 Integración opcional con WickedWhims. Permite acceder a ajustes de autonomía global desde el menú de los sofás. Requiere el mod principal y WickedWhims. Consulta las notas de versión para conocer los ajustes y la compatibilidad.
 
 Archivo: `BetterControl_Behaviour_WickedWhims.package`.
-
-### Passersby Behaviour — Comportamiento de transeúntes
-
-En las versiones de desarrollo que incluyen este módulo, utiliza las lámparas del solar activo para configurar la actividad de las calles. El código contempla los modos de horario de EA, barrios aleatorios y multitudes forzadas, así como ajustes de densidad y límites de población. Los límites elevados pueden afectar al rendimiento; aumentar el límite de EA afecta globalmente a los PNJ. Empieza con el horario de EA y densidad x1. Los nombres de estos ajustes se traducen aquí con fines explicativos y pueden aparecer en inglés en el juego.
-
-Instala juntos `BetterControl_Behaviour_Passersby.package` y `BetterControl_Behaviour_Passersby.ts4script`. Se requiere el mod principal. No combines el módulo separado con versiones antiguas integradas.
-
-✛ [Transeúntes — Guía completa](ES-Passersby)
 
 ## Compatibilidad y limitaciones
 

@@ -15,7 +15,6 @@ No necesitas instalar todos los módulos para disfrutar de Better Control.
 - Los Sims 4.
 - Una versión de Better Control compatible con tu versión del juego.
 - Contenido personalizado y mods de script activados.
-- WickedWhims, únicamente si deseas utilizar su integración opcional.
 
 Consulta siempre los requisitos y la información de compatibilidad de cada versión.
 
@@ -25,7 +24,7 @@ Consulta siempre los requisitos y la información de compatibilidad de cada vers
 
 ✛ [Better Control en CurseForge](https://www.curseforge.com/sims4/mods/better-control)
 
-La disponibilidad y los requisitos de compatibilidad pueden variar entre las versiones públicas, los módulos de acceso anticipado y las versiones especiales.
+La disponibilidad y los requisitos de compatibilidad pueden variar entre las versiones públicas y los módulos de acceso anticipado.
 
 ## Instalar el mod principal
 
@@ -52,8 +51,6 @@ No descomprimas el contenido del propio archivo `.ts4script`.
 ```text
 Documents/Electronic Arts/The Sims 4/Mods/
 ```
-
-Si OneDrive gestiona tu carpeta Documentos, su ubicación real puede ser diferente.
 
 ### macOS
 

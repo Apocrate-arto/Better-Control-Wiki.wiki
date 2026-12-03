@@ -43,11 +43,11 @@ Mods affecting the same systems may interact with Better Control.
 
 These are potential conflict categories, not a confirmed list of incompatible mods.
 
-## Control Any Sim and Control Any Sim — Reborn
+## Control Any Sim Reborn
 
-Better Control and Control Any Sim provide related gameplay features.
+Better Control and Control Any Sim Reborn provide related gameplay features.
 
-I recommend using either Better Control or Control Any Sim / Control Any Sim — Reborn, rather than installing them together.
+I recommend using either Better Control or Control Any Sim Reborn, rather than installing them together.
 
 Remove the previous control mod according to its own uninstall instructions before switching.
 
@@ -58,8 +58,6 @@ Each optional module has its own requirements and limitations.
 - [Dance Behaviour](EN-Dance)
 - [Passersby Behaviour](Passersby-Module-Guide)
 - [WickedWhims Integration](EN-WickedWhims)
-
-Do not combine the standalone Passersby extension with an older Better Control build that already includes the integrated Passersby system.
 
 Use compatible module files belonging to the intended release.
 
